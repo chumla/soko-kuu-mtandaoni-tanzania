@@ -13,11 +13,11 @@
         .btn-post:hover { background-color: #e68900; }
         
         /* Fomu ya Tangazo */
-        #fomuTangazo { display: none; max-width: 450px; background: #fff; color: #333; padding: 20px; margin: 20px auto 0 auto; border-radius: 8px; border-top: 6px solid #1877F2; text-align: left; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
-        #fomuTangazo h3 { margin-top: 0; color: #1877F2; }
+        #fomuTangazo { display: none; max-width: 450px; background: #fff; color: #333; padding: 20px; margin: 20px auto 0 auto; border-radius: 8px; border-top: 6px solid #25D366; text-align: left; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+        #fomuTangazo h3 { margin-top: 0; color: #128C7E; }
         #fomuTangazo input, #fomuTangazo select, #fomuTangazo textarea { width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: Arial, sans-serif; }
-        .btn-submit { background: #1877F2; color: #fff; padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; font-size: 15px; }
-        .btn-submit:hover { background: #145dbf; }
+        .btn-submit { background: #25D366; color: #fff; padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; font-size: 15px; }
+        .btn-submit:hover { background: #1ebe5d; }
 
         .search-box { max-width: 600px; margin: -22px auto 20px auto; padding: 0 15px; }
         .search-box input { width: 100%; padding: 14px 20px; border: none; border-radius: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); font-size: 16px; box-sizing: border-box; }
@@ -38,8 +38,8 @@
 
         .actions { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; }
         .btn { padding: 10px 16px; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 14px; color: white; }
-        .btn-facebook { background-color: #1877F2; }
-        .btn-facebook:hover { background-color: #145dbf; }
+        .btn-whatsapp { background-color: #25D366; }
+        .btn-whatsapp:hover { background-color: #1ebe5d; }
         .btn-call { background-color: #0056b3; }
 
         .warning { background-color: #fff3cd; color: #856404; padding: 12px; border-radius: 5px; font-size: 13px; margin-top: 20px; border: 1px solid #ffeeba; }
@@ -57,15 +57,15 @@
         <!-- Fomu ya Kuweka Tangazo -->
         <div id="fomuTangazo">
             <h3>Weka Tangazo Lako</h3>
-            <form onsubmit="tumaFacebook(event)">
+            <form onsubmit="tumaWhatsapp(event)">
                 <input type="text" id="jinaBiashara" placeholder="Jina la Bidhaa au Biashara *" required>
-                <input type="tel" id="simuMuuzaji" placeholder="Namba yako ya Simu au Jina la Facebook *" required>
+                <input type="tel" id="simuMuuzaji" placeholder="Namba yako ya Simu (WhatsApp) *" required>
                 <select id="ainaTangazo">
                     <option value="Tangazo la Kawaida (TZS 3,000)">Tangazo la Kawaida (TZS 3,000)</option>
                     <option value="Tangazo Maalum - Juu Kabisa (TZS 5,000)">Tangazo Maalum - Juu Kabisa (TZS 5,000)</option>
                 </select>
                 <textarea id="maelezoTangazo" rows="4" placeholder="Maelezo ya bidhaa, mahali ulipo na bei *" required></textarea>
-                <button type="submit" class="btn-submit">Tuma Tangazo Facebook</button>
+                <button type="submit" class="btn-submit">Tuma Tangazo WhatsApp</button>
             </form>
         </div>
     </div>
@@ -93,7 +93,7 @@
                 <p>Simu mpya kwenye boksi lake, inakuja na waranti ya mwaka mmoja. Tunatuma mikoani kote.</p>
                 <div class="price">Bei: TZS 600,000</div>
                 <div class="actions">
-                    <a href="https://m.me" target="_blank" class="btn btn-facebook">Chati Facebook</a>
+                    <a href="https://wa.me." target="_blank" class="btn btn-whatsapp">Chati WhatsApp</a>
                     <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
                 </div>
             </div>
@@ -108,7 +108,7 @@
                 <p>Saizi zote zinapatikana (40 - 45). Imara na vinadumu muda mrefu.</p>
                 <div class="price">Bei: TZS 45,000</div>
                 <div class="actions">
-                    <a href="https://m.me" target="_blank" class="btn btn-facebook">Chati Facebook</a>
+                    <a href="https://wa.me." target="_blank" class="btn btn-whatsapp">Chati WhatsApp</a>
                     <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
                 </div>
             </div>
@@ -123,7 +123,7 @@
                 <p>Saizi zote zinapatikana (40 - 45). Imara na vinadumu muda mrefu.</p>
                 <div class="price">Bei: TZS 45,000</div>
                 <div class="actions">
-                    <a href="https://m.me" target="_blank" class="btn btn-facebook">Chati Facebook</a>
+                    <a href="https://wa.me." target="_blank" class="btn btn-whatsapp">Chati WhatsApp</a>
                     <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
                 </div>
             </div>
@@ -146,24 +146,9 @@
     </div>
 
     <script>
-        // 1. Kazi ya kutafuta bidhaa
-        function tafutaBidhaa() {
-            let input = document.getElementById('searchInput').value.toLowerCase();
-            let items = document.getElementsByClassName('item');
-
-            for (let i = 0; i < items.length; i++) {
-                let text = items[i].innerText.toLowerCase();
-                if (text.includes(input)) {
-                    items[i].style.display = "flex";
-                } else {
-                    items[i].style.display = "none";
-                }
-            }
-        }
-
-        // 2. Kufungua na kufunga fomu ya tangazo
+        // 1. Kazi ya kufungua na kufunga fomu ya tangazo
         function funguaFomu() {
-            let fomu = document.getElementById('fomuTangazo');
+            var fomu = document.getElementById("fomuTangazo");
             if (fomu.style.display === "block") {
                 fomu.style.display = "none";
             } else {
@@ -171,19 +156,29 @@
             }
         }
 
-        // 3. Kutuma tangazo kwenda Facebook Messenger yako
-        function tumaFacebook(event) {
+        // 2. Kazi ya kutafuta bidhaa
+        function tafutaBidhaa() {
+            var input = document.getElementById("searchInput").value.toLowerCase();
+            var bidhaa = document.getElementsByClassName("item");
+            for (var i = 0; i < bidhaa.length; i++) {
+                var maandishi = bidhaa[i].innerText.toLowerCase();
+                if (maandishi.includes(input)) {
+                    bidhaa[i].style.display = "flex";
+                } else {
+                    bidhaa[i].style.display = "none";
+                }
+            }
+        }
+
+        // 3. Kazi ya kutuma tangazo moja kwa moja WhatsApp
+        function tumaWhatsapp(event) {
             event.preventDefault();
+            var jina = document.getElementById("jinaBiashara").value;
+            var simu = document.getElementById("simuMuuzaji").value;
+            var aina = document.getElementById("ainaTangazo").value;
+            var maelezo = document.getElementById("maelezoTangazo").value;
 
-            let usernameFacebook = "JINA_LA_UKURASA_WAKO"; // WEKA USERNAME YA FACEBOOK PAGE AU PROFILE YAKO HAPA
-            let jina = document.getElementById("jinaBiashara").value;
-            let simu = document.getElementById("simuMuuzaji").value;
-            let aina = document.getElementById("ainaTangazo").value;
-            let maelezo = document.getElementById("maelezoTangazo").value;
+            // WEKA NAMBA YAKO YA WHATSAPP HAPA (ikianza na 255 bila + au 0)
+            var nambaYakoWhatsapp = "255712345678";
 
-            let ujumbe = "Habari, naomba kuweka tangazo:\n" +
-                         "Bidhaa/Biashara: " + jina + "\n" +
-                         "Mawasiliano: " + simu + "\n" +
-                         "Aina ya Tangazo: " + aina + "\n" +
-                         "Maelezo: " + maelezo;
-
+            var ujumbe = "Habari! Nataka kuweka tangazo Soko Kuu:\n\n" +
