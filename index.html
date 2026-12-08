@@ -1,184 +1,147 @@
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soko Kuu Tanzania - Uza na Nunua Bidhaa</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 0; color: #333; }
-        .header { background: #0056b3; color: white; text-align: center; padding: 30px 15px 40px 15px; }
-        .header h1 { margin: 0 0 10px 0; font-size: 26px; }
-        .header p { margin: 0 0 20px 0; font-size: 15px; }
-        .btn-post { background-color: #ff9800; color: white; padding: 14px 25px; text-decoration: none; font-weight: bold; border-radius: 30px; display: inline-block; font-size: 16px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); border: none; cursor: pointer; }
-        .btn-post:hover { background-color: #e68900; }
-        
-        /* Fomu ya Tangazo */
-        #fomuTangazo { display: none; max-width: 450px; background: #fff; color: #333; padding: 20px; margin: 20px auto 0 auto; border-radius: 8px; border-top: 6px solid #25D366; text-align: left; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
-        #fomuTangazo h3 { margin-top: 0; color: #128C7E; }
-        #fomuTangazo input, #fomuTangazo select, #fomuTangazo textarea { width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: Arial, sans-serif; }
-        .btn-submit { background: #25D366; color: #fff; padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; font-size: 15px; }
-        .btn-submit:hover { background: #1ebe5d; }
-
-        .search-box { max-width: 600px; margin: -22px auto 20px auto; padding: 0 15px; }
-        .search-box input { width: 100%; padding: 14px 20px; border: none; border-radius: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); font-size: 16px; box-sizing: border-box; }
-
-        .container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
-        
-        .ad-space { background: #e9ecef; border: 1px dashed #adb5bd; text-align: center; padding: 15px; margin: 20px 0; border-radius: 8px; color: #6c757d; font-size: 13px; }
-
-        .card { background: white; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); display: flex; flex-wrap: wrap; gap: 20px; align-items: center; position: relative; }
-        .card.featured { border: 2px solid #ff9800; }
-        .badge { position: absolute; top: 10px; right: 10px; background: #ff9800; color: white; padding: 4px 10px; font-size: 12px; font-weight: bold; border-radius: 4px; }
-        
-        .card img { width: 180px; height: 180px; object-fit: cover; border-radius: 8px; background: #eee; }
-        .card-info { flex: 1; min-width: 240px; }
-        .card-info h3 { margin: 0 0 8px 0; color: #0056b3; }
-        .location { font-size: 13px; color: #666; margin-bottom: 8px; }
-        .price { color: #28a745; font-size: 18px; font-weight: bold; margin: 10px 0; }
-
-        .actions { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; }
-        .btn { padding: 10px 16px; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 14px; color: white; }
-        .btn-whatsapp { background-color: #25D366; }
-        .btn-whatsapp:hover { background-color: #1ebe5d; }
-        .btn-call { background-color: #0056b3; }
-
-        .warning { background-color: #fff3cd; color: #856404; padding: 12px; border-radius: 5px; font-size: 13px; margin-top: 20px; border: 1px solid #ffeeba; }
-        .footer { background: #222; color: #ccc; text-align: center; padding: 20px; margin-top: 40px; font-size: 14px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soko Kuu Mtandaoni Tanzania</title>
+<style>
+body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 0; color: #333; }
+.header { background: #0056b3; color: #fff; text-align: center; padding: 30px 15px 40px; }
+.header h1 { margin: 0 0 10px; font-size: 26px; }
+.header p { margin: 0 0 20px; font-size: 15px; }
+.btn-post { background: #ff9800; color: #fff; padding: 14px 25px; font-weight: bold; border-radius: 30px; font-size: 16px; border: none; cursor: pointer; }
+#fomuTangazo { display: none; max-width: 450px; background: #fff; color: #333; padding: 20px; margin: 20px auto 0; border-radius: 8px; border-top: 6px solid #25D366; text-align: left; }
+#fomuTangazo h3 { margin-top: 0; color: #128C7E; }
+#fomuTangazo input, #fomuTangazo select, #fomuTangazo textarea { width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+.btn-submit { background: #25D366; color: #fff; padding: 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; font-size: 15px; }
+.search-box { max-width: 600px; margin: -22px auto 20px; padding: 0 15px; }
+.search-box input { width: 100%; padding: 14px 20px; border: none; border-radius: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); font-size: 16px; box-sizing: border-box; }
+.container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+.ad-space { background: #e9ecef; border: 1px dashed #adb5bd; text-align: center; padding: 15px; margin: 20px 0; border-radius: 8px; color: #6c757d; font-size: 13px; }
+.card { background: #fff; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); display: flex; flex-wrap: wrap; gap: 20px; align-items: center; position: relative; }
+.card.featured { border: 2px solid #ff9800; }
+.badge { position: absolute; top: 10px; right: 10px; background: #ff9800; color: #fff; padding: 4px 10px; font-size: 12px; font-weight: bold; border-radius: 4px; }
+.card img { width: 180px; height: 180px; object-fit: cover; border-radius: 8px; background: #eee; }
+.card-info { flex: 1; min-width: 240px; }
+.card-info h3 { margin: 0 0 8px; color: #0056b3; }
+.location { font-size: 13px; color: #666; margin-bottom: 8px; }
+.price { color: #28a745; font-size: 18px; font-weight: bold; margin: 10px 0; }
+.actions { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { padding: 10px 16px; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 14px; color: #fff; display: inline-block; }
+.btn-whatsapp { background: #25D366; }
+.btn-call { background: #0056b3; }
+.warning { background: #fff3cd; color: #856404; padding: 12px; border-radius: 5px; font-size: 13px; margin-top: 20px; border: 1px solid #ffeeba; }
+.footer { background: #222; color: #ccc; text-align: center; padding: 20px; margin-top: 40px; font-size: 14px; }
+</style>
 </head>
 <body>
 
-    <div class="header">
-        <h1>Soko Kuu Mtandaoni Tanzania</h1>
-        <p>Nunua bidhaa kwa haraka au tangaza biashara yako iwafikie wateja wengi</p>
-        
-        <button onclick="funguaFomu()" class="btn-post">+ Tangaza Bidhaa Yako (TZS 3,000)</button>
+<div class="header">
+    <h1>Soko Kuu Mtandaoni Tanzania</h1>
+    <p>Nunua bidhaa kwa haraka au tangaza biashara yako iwafikie wateja wengi</p>
+    <button type="button" onclick="funguaFomu()" class="btn-post">+ Tangaza Bidhaa Yako (TZS 3,000)</button>
 
-        <!-- Fomu ya Kuweka Tangazo -->
-        <div id="fomuTangazo">
-            <h3>Weka Tangazo Lako</h3>
-            <form onsubmit="tumaWhatsapp(event)">
-                <input type="text" id="jinaBiashara" placeholder="Jina la Bidhaa au Biashara *" required>
-                <input type="tel" id="simuMuuzaji" placeholder="Namba yako ya Simu (WhatsApp) *" required>
-                <select id="ainaTangazo">
-                    <option value="Tangazo la Kawaida (TZS 3,000)">Tangazo la Kawaida (TZS 3,000)</option>
-                    <option value="Tangazo Maalum - Juu Kabisa (TZS 5,000)">Tangazo Maalum - Juu Kabisa (TZS 5,000)</option>
-                </select>
-                <textarea id="maelezoTangazo" rows="4" placeholder="Maelezo ya bidhaa, mahali ulipo na bei *" required></textarea>
-                <button type="submit" class="btn-submit">Tuma Tangazo WhatsApp</button>
-            </form>
-        </div>
+    <div id="fomuTangazo">
+        <h3>Weka Tangazo Lako</h3>
+        <form onsubmit="tumaWhatsapp(event)">
+            <input type="text" id="jinaBiashara" placeholder="Jina la Bidhaa au Biashara *" required>
+            <input type="tel" id="simuMuuzaji" placeholder="Namba yako ya Simu (WhatsApp) *" required>
+            <select id="ainaTangazo">
+                <option value="Tangazo la Kawaida (TZS 3,000)">Tangazo la Kawaida (TZS 3,000)</option>
+                <option value="Tangazo Maalum - Juu Kabisa (TZS 5,000)">Tangazo Maalum - Juu Kabisa (TZS 5,000)</option>
+            </select>
+            <textarea id="maelezoTangazo" rows="4" placeholder="Maelezo ya bidhaa, mahali ulipo na bei *" required></textarea>
+            <button type="submit" class="btn-submit">Tuma Tangazo WhatsApp</button>
+        </form>
     </div>
+</div>
 
-    <div class="search-box">
-        <input type="text" id="searchInput" onkeyup="tafutaBidhaa()" placeholder="Tafuta bidhaa hapa... (mfano: Simu, Kiwanja, Viatu)">
-    </div>
+<div class="search-box">
+    <input type="text" id="searchInput" onkeyup="tafutaBidhaa()" placeholder="Tafuta bidhaa hapa... (mfano: Simu, Kiwanja, Viatu)">
+</div>
 
-    <div class="container">
+<div class="container">
+    <div class="ad-space">Nafasi ya Tangazo (Wasiliana nasi kuweka bango lako hapa)</div>
+    <h2>Bidhaa Zinazouzwa Sasa</h2>
 
-        <!-- NAFASI YA TANGAZO LA JUU -->
-        <div class="ad-space">
-            Nafasi ya Tangazo (Wasiliana nasi kuweka bango lako hapa)
-        </div>
-
-        <h2>Bidhaa Zinazouzwa Sasa</h2>
-
-        <!-- BIDHAA YA 1 (Tangazo Maalum) -->
-        <div class="card featured item">
-            <span class="badge">TANGAZO MAALUM</span>
-            <img src="simu.jpg" alt="Simu Janja Mpya">
-            <div class="card-info">
-                <h3>Simu Janja (Smartphone) Mpya Dukani</h3>
-                <div class="location">📍 Kariakoo, Dar es Salaam</div>
-                <p>Simu mpya kwenye boksi lake, inakuja na waranti ya mwaka mmoja. Tunatuma mikoani kote.</p>
-                <div class="price">Bei: TZS 600,000</div>
-                <div class="actions">
-                    <a href="https://wa.me." target="_blank" class="btn btn-whatsapp">Chati WhatsApp</a>
-                    <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
-                </div>
+    <div class="card featured item">
+        <span class="badge">TANGAZO MAALUM</span>
+        <img src="simu.jpg" alt="Simu Janja Mpya">
+        <div class="card-info">
+            <h3>Simu Janja (Smartphone) Mpya Dukani</h3>
+            <div class="location">📍 Kariakoo, Dar es Salaam</div>
+            <p>Simu mpya kwenye boksi lake, inakuja na waranti ya mwaka mmoja. Tunatuma mikoani kote.</p>
+            <div class="price">Bei: TZS 600,000</div>
+            <div class="actions">
+                <a href="https://whatsapp.com" class="btn btn-whatsapp">Chati WhatsApp</a>
+                <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
             </div>
         </div>
-
-        <!-- BIDHAA YA 2 -->
-        <div class="card item">
-            <img src="viatu1.jpg" alt="Viatu vya Michezo">
-            <div class="card-info">
-                <h3>Viatu vya Michezo (Sneakers) Original</h3>
-                <div class="location">📍 Sinza, Dar es Salaam</div>
-                <p>Saizi zote zinapatikana (40 - 45). Imara na vinadumu muda mrefu.</p>
-                <div class="price">Bei: TZS 45,000</div>
-                <div class="actions">
-                    <a href="https://wa.me." target="_blank" class="btn btn-whatsapp">Chati WhatsApp</a>
-                    <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
-                </div>
-            </div>
-        </div>
-       
-        <!-- BIDHAA YA 3 -->
-        <div class="card item">
-            <img src="viatu2.jpg" alt="Viatu vya Mitoko">
-            <div class="card-info">
-                <h3>Viatu vya Mitoko Mikali (Sneakers) Original</h3>
-                <div class="location">📍 Sinza, Dar es Salaam</div>
-                <p>Saizi zote zinapatikana (40 - 45). Imara na vinadumu muda mrefu.</p>
-                <div class="price">Bei: TZS 45,000</div>
-                <div class="actions">
-                    <a href="https://wa.me." target="_blank" class="btn btn-whatsapp">Chati WhatsApp</a>
-                    <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
-                </div>
-            </div>
-        </div>
-       
-        <!-- NAFASI YA TANGAZO LA CHINI -->
-        <div class="ad-space">
-            Nafasi ya Tangazo la Biashara
-        </div>
-
-        <div class="warning">
-            <strong>⚠️ Tahadhari kwa Mnunuzi:</strong> Usitume pesa kabla ya kuona bidhaa na kujiridhisha. Kutana na muuzaji mahali pa wazi na salama.
-        </div>
-
     </div>
 
-    <div class="footer">
-        <p>&copy; 2026 Soko Kuu Mtandaoni Tanzania.</p>
-        <p>Lipia Tangazo Lako: M-Pesa / Tigo Pesa <strong>07XX XXX XXX</strong> (Jina: Omary Saidi)</p>
+    <div class="card item">
+        <img src="viatu1.jpg" alt="Viatu vya Michezo">
+        <div class="card-info">
+            <h3>Viatu vya Michezo (Sneakers) Original</h3>
+            <div class="location">📍 Sinza, Dar es Salaam</div>
+            <p>Saizi zote zinapatikana (40 - 45). Imara na vinadumu muda mrefu.</p>
+            <div class="price">Bei: TZS 45,000</div>
+            <div class="actions">
+                <a href="https://whatsapp.com" class="btn btn-whatsapp">Chati WhatsApp</a>
+                <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
+            </div>
+        </div>
     </div>
 
-    <script>
-        // 1. Kazi ya kufungua na kufunga fomu ya tangazo
-        function funguaFomu() {
-            var fomu = document.getElementById("fomuTangazo");
-            if (fomu.style.display === "block") {
-                fomu.style.display = "none";
-            } else {
-                fomu.style.display = "block";
-            }
-        }
+    <div class="card item">
+        <img src="viatu2.jpg" alt="Viatu vya Mitoko">
+        <div class="card-info">
+            <h3>Viatu vya Mitoko Mikali (Sneakers) Original</h3>
+            <div class="location">📍 Sinza, Dar es Salaam</div>
+            <p>Saizi zote zinapatikana (40 - 45). Imara na vinadumu muda mrefu.</p>
+            <div class="price">Bei: TZS 45,000</div>
+            <div class="actions">
+                <a href="https://whatsapp.com" class="btn btn-whatsapp">Chati WhatsApp</a>
+                <a href="tel:+255712345678" class="btn btn-call">Piga Simu: 0712 345 678</a>
+            </div>
+        </div>
+    </div>
 
-        // 2. Kazi ya kutafuta bidhaa
-        function tafutaBidhaa() {
-            var input = document.getElementById("searchInput").value.toLowerCase();
-            var bidhaa = document.getElementsByClassName("item");
-            for (var i = 0; i < bidhaa.length; i++) {
-                var maandishi = bidhaa[i].innerText.toLowerCase();
-                if (maandishi.includes(input)) {
-                    bidhaa[i].style.display = "flex";
-                } else {
-                    bidhaa[i].style.display = "none";
-                }
-            }
-        }
+    <div class="ad-space">Nafasi ya Tangazo la Biashara</div>
+    <div class="warning"><strong>⚠️ Tahadhari kwa Mnunuzi:</strong> Usitume pesa kabla ya kuona bidhaa na kujiridhisha. Kutana na muuzaji mahali pa wazi na salama.</div>
+</div>
 
-        // 3. Kazi ya kutuma tangazo moja kwa moja WhatsApp
-        function tumaWhatsapp(event) {
-            event.preventDefault();
-            var jina = document.getElementById("jinaBiashara").value;
-            var simu = document.getElementById("simuMuuzaji").value;
-            var aina = document.getElementById("ainaTangazo").value;
-            var maelezo = document.getElementById("maelezoTangazo").value;
+<div class="footer">
+    <p>&copy; 2026 Soko Kuu Mtandaoni Tanzania.</p>
+    <p>Lipia Tangazo Lako: M-Pesa / Tigo Pesa <strong>0711 554 264</strong> (Jina: Omary Saidi)</p>
+</div>
 
-            // WEKA NAMBA YAKO YA WHATSAPP HAPA (ikianza na 255 bila + au 0)
-            var nambaYakoWhatsapp = "255712345678";
+<script>
+function funguaFomu() {
+    var fomu = document.getElementById("fomuTangazo");
+    fomu.style.display = (fomu.style.display === "block") ? "none" : "block";
+}
 
-            var ujumbe = "Habari! Nataka kuweka tangazo Soko Kuu:\n\n" +
+function tafutaBidhaa() {
+    var input = document.getElementById("searchInput").value.toLowerCase();
+    var bidhaa = document.getElementsByClassName("item");
+    for (var i = 0; i < bidhaa.length; i++) {
+        bidhaa[i].style.display = bidhaa[i].innerText.toLowerCase().includes(input) ? "flex" : "none";
+    }
+}
+
+function tumaWhatsapp(event) {
+    event.preventDefault();
+    var jina = document.getElementById("jinaBiashara").value;
+    var simu = document.getElementById("simuMuuzaji").value;
+    var aina = document.getElementById("ainaTangazo").value;
+    var maelezo = document.getElementById("maelezoTangazo").value;
+    var namba = "255712345678";
+    var ujumbe = "Habari! Nataka kuweka tangazo Soko Kuu:\nBidhaa: " + jina + "\nSimu: " + simu + "\nAina: " + aina + "\nMaelezo: " + maelezo;
+    window.location.href = "https://whatsapp.com" + namba + "&text=" + encodeURIComponent(ujumbe);
+}
+</script>
+
+</body>
+</html>
+ 
